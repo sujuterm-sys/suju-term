@@ -1,0 +1,6 @@
+{
+  "name": "SuJu Term",
+  "description": "Mobile-first AI cybersecurity and ethical hacking terminal workstation featuring a 10-provider AI auto-router, 10 built-in security tools, virtual filesystem, mobile code editor, and live Python/JS execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
